@@ -51,7 +51,7 @@ client.sendEmailWithTemplate({
       "ContentType": "image/png",
       // This is important, and matches the 
       // 'src' attribute in the email markup.
-      "ContentID" : "logo.png"
+      "ContentID" : "cid:logo.png"
    }]
 });
 ```

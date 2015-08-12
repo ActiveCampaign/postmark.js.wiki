@@ -3,8 +3,8 @@ Generally speaking, there are two major ways to include images in the html body 
 #### Option 1 - Link directly to the image:
 
 ```html
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 
-    Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
   <body>
     <center><img src="http://example.com/logo.png"/></center><br/>
@@ -20,8 +20,8 @@ This option is convenient, and doesn't require you to send the image attachment 
 ##### Step 1: Create a template that references `cid:logo.png` in the html markup:
 
 ```html
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 
-    Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" 
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
   <body>
     <center><img src="cid:logo.png"/></center><br/>
@@ -49,7 +49,8 @@ client.sendEmailWithTemplate({
       "Content": fs.readFileSync("./logo.png").toString('base64'),
       "Name": "logo.png",
       "ContentType": "image/png",
-      // This is important, and matches the 'src' attribute in the email markup.
+      // This is important, and matches the 
+      // 'src' attribute in the email markup.
       "ContentID" : "logo.png"
    }]
 });

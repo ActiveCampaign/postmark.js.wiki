@@ -1,1 +1,1 @@
-This page will contain known problems you could encounter while using the library and solutions.
+This page will contain known problems you could encounter while using the library and how to resolve them.

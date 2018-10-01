@@ -13,7 +13,11 @@ To read more about tokens, check out our [developer docs](https://postmarkapp.co
 Sending email with [Postmark](https://postmarkapp.com/) is super easy, check out the following code example.
 
 ``` javascript
-let client = new ServerClient(<server token>);
+var postmark = require("postmark");
+
+// Example request
+var client = new postmark.Client("<server token>");
+
 client.sendEmail(
     {
         From: "igor@example.com",

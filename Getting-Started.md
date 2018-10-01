@@ -12,12 +12,20 @@ To read more about tokens, check out our [developer docs](https://postmarkapp.co
 
 Sending email with [Postmark](https://postmarkapp.com/) is super easy, check out the following code example.
 
-``` java
-ApiClient client = Postmark.getApiClient(<server token>);
-Message message = new Message(<sender signature>, "igor@example.com", "Hello from Postmark!", "Hello message body");
-MessageResponse response = client.deliverMessage(message);
+``` javascript
+let client = new ServerClient(<server token>);
+client.sendEmail(
+    {
+        From: "igor@example.com",
+        To: "chris@example.com",
+        Subject: "Hello from Postmark!",
+        HtmlBody: "Hello message body."
+    }
+).then(response => {
+    console.log("Sending message");
+    console.log(response.To);
+    console.log(response.Message);
+});
 ```
 
-Please note that in in the code example above you need to change <server token> to a server token from your account, and you need to change <sender signature> to a verified signature (from address), you created in your account.
-
-Next, we will check out more advanced sending techniques and other API features. Check out our wiki pages sidebar for details.
+Please note that in the code example above you need to change <server token> to a server token from your account, and you need to change <sender signature> to a verified signature (from address), you created in your account.

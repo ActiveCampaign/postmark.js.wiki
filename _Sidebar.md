@@ -2,6 +2,7 @@
 
 * [Overview](https://github.com/wildbit/postmark.js/wiki)
 * [Getting started](https://github.com/wildbit/postmark.js/wiki/Getting-Started)
+* [Embedding images in emails](https://github.com/wildbit/postmark.js/wiki/Embedding-Images-in-Emails)
 * [Troubleshooting](https://github.com/wildbit/postmark.js/wiki/Troubleshooting)
 * [Known issues and how to resolve them](https://github.com/wildbit/postmark.js/wiki/Known-issues-and-how-to-resolve-them)
 

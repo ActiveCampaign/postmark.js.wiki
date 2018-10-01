@@ -14,8 +14,6 @@ Sending email with [Postmark](https://postmarkapp.com/) is super easy, check out
 
 ``` javascript
 var postmark = require("postmark");
-
-// Example request
 var client = new postmark.Client("<server token>");
 
 client.sendEmail(

@@ -36,7 +36,7 @@ var fs = require('fs');
 var postmark = require("postmark");
 
 // Example request
-var client = new postmark.Client("<token>");
+var client = new postmark.ServerClient("<token>");
 
 client.sendEmailWithTemplate({
   "From": "sender@example.com",

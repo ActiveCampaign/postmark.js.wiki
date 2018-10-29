@@ -132,7 +132,18 @@ client.sendEmail(message).then(response => {
 
 
 ``` javascript
-
+client.sendEmail(
+    {
+        From: "from@example.com",
+        To: "chris@example.com, ivan@example.com",
+        Cc: "john@example.com, smith@example.com",
+        Subject: "test email",
+        HtmlBody: "test",
+        TextBody: "test"
+    }
+).then(response => {
+    console.log(response.Message);
+});
 ``` 
 
 

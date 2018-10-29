@@ -58,7 +58,7 @@ client.activateBounce(1234567).then(result => {
 });
 ```
 
-## retrieve a list of all bounce tags
+## Retrieve a list of all bounce tags
 
 ``` javascript
 client.getBounceTags().then(result => {

@@ -1,6 +1,6 @@
 With [Postmark](https://postmarkapp.com) you can send emails easy. Before diving into this chapter, make sure you have checked out our [getting started page](https://github.com/wildbit/postmark.js/wiki/Getting-Started).
 
-To send a simple email, all you need to do is retrieve Postmark API client and send a message. You can validate the message by validating result.
+To send a simple email, all you need to do is to create Postmark ServerClient and send a message. You can validate the message by validating result.
 
 For these API requests you will need to use a server API token. 
 Once you obtain it, you will need to use server API client.

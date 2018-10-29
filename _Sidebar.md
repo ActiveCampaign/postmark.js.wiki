@@ -9,6 +9,7 @@
 * [Servers](https://github.com/wildbit/postmark.js/wiki/Servers)
 * [Messages](https://github.com/wildbit/postmark.js/wiki/Messages)
 * [Domains](https://github.com/wildbit/postmark.js/wiki/Domains)
+* [Sender Signatures](https://github.com/wildbit/postmark.js/wiki/Sender-signatures)
 * [Embedding images in emails](https://github.com/wildbit/postmark.js/wiki/Embedding-Images-in-Emails)
 * [Troubleshooting](https://github.com/wildbit/postmark.js/wiki/Troubleshooting)
 * [Known issues and how to resolve them](https://github.com/wildbit/postmark.js/wiki/Known-issues-and-how-to-resolve-them)

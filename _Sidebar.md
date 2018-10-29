@@ -15,6 +15,7 @@
 * [Trigger Tags](https://github.com/wildbit/postmark.js/wiki/Trigger-Tags)
 * [Trigger Inbound Rules](https://github.com/wildbit/postmark.js/wiki/Trigger-Inbound-Rules)
 * [Embedding images in emails](https://github.com/wildbit/postmark.js/wiki/Embedding-Images-in-Emails)
+* [Error Handling](https://github.com/wildbit/postmark.js/wiki/Error-Handling)
 * [Troubleshooting](https://github.com/wildbit/postmark.js/wiki/Troubleshooting)
 * [Known issues and how to resolve them](https://github.com/wildbit/postmark.js/wiki/Known-issues-and-how-to-resolve-them)
 

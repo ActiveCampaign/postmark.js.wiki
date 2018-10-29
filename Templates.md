@@ -53,7 +53,8 @@ client.createTemplate({Name: "welcome email", HtmlBody: "test", Subject: "test"}
 ``` java
 client.editTemplate(8773462, {Name: "changeName"}).then(result => {
     console.log(result.Name);
-});```
+});
+```
 
 ## Update template by Alias
 

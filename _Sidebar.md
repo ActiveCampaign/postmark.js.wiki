@@ -4,6 +4,7 @@
 * [Getting started](https://github.com/wildbit/postmark.js/wiki/Getting-Started)
 * [Email sending](https://github.com/wildbit/postmark.js/wiki/Email-sending)
 * [Bounces](https://github.com/wildbit/postmark.js/wiki/Bounces)
+* [Server](https://github.com/wildbit/postmark.js/wiki/Server)
 * [Templates](https://github.com/wildbit/postmark.js/wiki/Templates)
 * [Embedding images in emails](https://github.com/wildbit/postmark.js/wiki/Embedding-Images-in-Emails)
 * [Troubleshooting](https://github.com/wildbit/postmark.js/wiki/Troubleshooting)

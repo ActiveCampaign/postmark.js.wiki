@@ -8,7 +8,7 @@ possible resolution:
 
 check out:
 
-https://github.com/airbnb/enzyme/issues/1637
-https://github.com/anodynos/upath/issues/20
+(read article)[https://github.com/airbnb/enzyme/issues/1637]
+(read article)[https://github.com/anodynos/upath/issues/20]
 
 Removing lock files [might solve](https://github.com/wildbit/postmark.js/issues/33) the problem above. 

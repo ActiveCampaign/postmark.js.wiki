@@ -5,13 +5,9 @@ Let's check out both.
 
 ## Handling errors through promises
 
-This is the way we recommend handling errors. Each error will contain things like: 
+This is the way we recommend handling errors. Each error will contain things like `name`, `message`, `statusCode` so that you can distinguish them easily.
 
-* name,
-* message 
-* statusCode
-
-so you can distinguish them easily.
+Check out the following code example how error could be handled.
 
 ```
 let postmark = require("postmark")

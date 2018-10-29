@@ -1,7 +1,7 @@
 For these API requests you will need to use a account API token. 
 Once you obtain it, you will need to use account API client.
 
-``` java
+``` javascript
 let postmark = require("postmark")
 const accountToken = "xxxx-xxxxx-xxxx-xxxxx-xxxxxx"
 let accountClient = new postmark.AccountClient(accountToken);

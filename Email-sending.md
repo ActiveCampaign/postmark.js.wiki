@@ -10,7 +10,7 @@ let postmark = require("postmark")
 let client = new postmark.ServerClient(serverToken);
 ```
 
-## Deliver a simple message
+## Send a simple message
 
 ``` javascript
 client.sendEmail(

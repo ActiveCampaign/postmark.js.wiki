@@ -11,7 +11,7 @@
 * [Domains](https://github.com/wildbit/postmark.js/wiki/Domains)
 * [Sender Signatures](https://github.com/wildbit/postmark.js/wiki/Sender-signatures)
 * [Stats](https://github.com/wildbit/postmark.js/wiki/Stats)
-* [Tag Triggers](https://github.com/wildbit/postmark.js/wiki/Trigger-Tags)
+* [Trigger Tags](https://github.com/wildbit/postmark.js/wiki/Trigger-Tags)
 * [Embedding images in emails](https://github.com/wildbit/postmark.js/wiki/Embedding-Images-in-Emails)
 * [Troubleshooting](https://github.com/wildbit/postmark.js/wiki/Troubleshooting)
 * [Known issues and how to resolve them](https://github.com/wildbit/postmark.js/wiki/Known-issues-and-how-to-resolve-them)

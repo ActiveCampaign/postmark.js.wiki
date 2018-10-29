@@ -3,7 +3,7 @@ However migration to it should be pretty easy.
 
 All you would need to do is migrate clients.
 
-Version 1.x clients initialization:
+*Version 1.x clients initialization*
 
 ```javascript
 let postmark = require("postmark");
@@ -15,7 +15,7 @@ let client = new postmark.Client(serverToken);
 let accountClient = new postmark.AdminClient(accountToken);
 ```
 
-Version 2.x clients initialization:
+*Version 2.x clients initialization*
 
 ```javascript
 let postmark = require("postmark");

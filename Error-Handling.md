@@ -9,7 +9,7 @@ This is the way we recommend handling errors. Each error will contain things lik
 
 Check out the following code example how error could be handled.
 
-```
+```javascript
 let postmark = require("postmark")
 const accountToken = "xxxx-xxxxx-xxxx-xxxxx-xxxxxx"
 let accountClient = new postmark.AccountClient(accountToken);
@@ -21,6 +21,23 @@ accountClient.getDomain(1).then(result => {
         console.log("Unkown Postmark error");
         console.error(error)
     };
+
+    if (error.name === 'ApiInputError') {
+        console.log(error.name);
+    }
+});
+```
+
+## Handling errors through callbacks
+
+Logic used with callbacks would be similar.
+
+``` javascript
+accountClient.getDomain(1, function (error, data) {
+    if (error instanceof postmark.Errors.UnknownError) {
+        console.log("Unkown Postmark error");
+        console.error(error)
+    }
 
     if (error.name === 'ApiInputError') {
         console.log(error.name);

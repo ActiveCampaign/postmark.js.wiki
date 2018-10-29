@@ -15,8 +15,9 @@ Sending email with [Postmark](https://postmarkapp.com/) is super easy, check out
 The example shows code in Javascript ES5:
 
 ``` javascript
-var postmark = require("postmark");
-var client = new postmark.ServerClient("<server token>");
+var postmark = require("postmark")
+var serverToken = "xxxx-xxxxx-xxxx-xxxxx-xxxxxx"
+var client = new postmark.ServerClient(serverToken);
 
 client.sendEmail(
     {
@@ -33,8 +34,9 @@ client.sendEmail(
 Same example using Javascript ES6 code:
 
 ``` javascript
-let postmark = require("postmark");
-let client = new postmark.ServerClient("<server token>");
+let postmark = require("postmark")
+const serverToken = "xxxx-xxxxx-xxxx-xxxxx-xxxxxx"
+let client = new postmark.ServerClient(serverToken);
 
 client.sendEmail(
     {

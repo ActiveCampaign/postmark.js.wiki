@@ -1,0 +1,156 @@
+With [Postmark](https://postmarkapp.com) you can send email super easy. Before diving into this chapter, make sure you have checked out our [getting started page](https://github.com/wildbit/postmark.js/wiki/Getting-Started).
+
+To send a simple email, all you need to do is retrieve Postmark API client and send a message. You can validate the message by validating result.
+
+For these API requests you will need to use a server API token. 
+Once you obtain it, you will need to use server API client.
+
+``` javascript
+const serverToken = "xxxx-xxxxx-xxxx-xxxxx-xxxxxx"
+let postmark = require("postmark")
+let client = new postmark.ServerClient(serverToken);
+```
+
+## Deliver a simple message
+
+``` javascript
+client.sendEmail(
+    {
+        From: "from@example.com",
+        To: "to@example.com",
+        Subject: "test email",
+        HtmlBody: "test",
+        TextBody: "test"
+    }
+).then(response => {
+    console.log(response.To);
+    console.log(response.SubmittedAt);
+    console.log(response.Message);
+    console.log(response.MessageID);
+    console.log(response.ErrorCode);
+});
+```
+
+## Sending a message with tag
+
+``` javascript
+client.sendEmail(
+    {
+        From: "from@example.com",
+        To: "to@example.com",
+        Subject: "test email",
+        HtmlBody: "test",
+        TextBody: "test",
+        Tag: "test_tag"
+    }
+).then(response => {
+    console.log(response.Message);
+});
+```
+
+## Sending a message with metadata
+
+``` javascript
+client.sendEmail(
+    {
+        From: "from@example.com",
+        To: "to@example.com",
+        Subject: "test email",
+        HtmlBody: "test",
+        Metadata: {"parameter1": "1", "parameter2": "2"}
+    }
+).then(response => {
+    console.log(response.Message);
+});
+```
+
+## Sending a message with open tracking enabled
+
+``` javascript
+client.sendEmail(
+    {
+        From: "from@example.com",
+        To: "to@example.com",
+        Subject: "test email",
+        HtmlBody: "test",
+        TrackOpens: true
+    }
+);
+``` 
+
+## Sending a message with link tracking enabled
+
+Setting up link tracking is easy. All you need to to is set the message to track links with setting tracking type to: 
+
+* HtmlOnly
+* TextOnly
+* HtmlAndText
+* None
+
+This will allow Postmark to track emails in text, html body of your message or both.
+
+``` javascript
+client.sendEmail(
+    {
+        From: "from@example.com",
+        To: "to@example.com",
+        Subject: "test email",
+        HtmlBody: "test",
+        TrackLinks: "TextOnly"
+    }
+);
+``` 
+
+## Sending a message with attachments
+
+
+``` javascript
+
+```
+
+## Sending a message with custom headers
+
+Library allows you to simply specify custom headers which you would like to be sent in your email message.
+Postmark library allows you to specify headers by passing an Array of all your headers.
+
+Check out the code example.
+
+``` javascript
+
+``` 
+
+## Sending message to multiple recipients
+
+
+``` javascript
+
+``` 
+
+
+## Deliver email in batches
+
+Sometimes you would like to send many emails at once. Postmark allows you to do that by sending array of emails in batches. In order to do that, check out the following code example:
+
+``` javascript
+client.sendEmailBatch(
+    [{
+        From: "from@example.com",
+        To: "smith@example.com",
+        Subject: "first email",
+        HtmlBody: "test body"
+    },
+    {
+        From: "from@example.com",
+        To: "john@example.com",
+        Subject: "second email",
+        TextBody: "test"
+    }]
+).then(response => {
+    console.log(response[0].Message);
+    console.log(response[1].Message);
+});
+``` 
+
+
+
+       

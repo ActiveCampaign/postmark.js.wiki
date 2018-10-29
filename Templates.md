@@ -72,7 +72,7 @@ client.deleteTemplate(123456).then(result => {
 });
 ```
 
-**Delete template by Alias**
+## Delete template by Alias
 
 ``` java
 client.deleteTemplate("password_reset").then(result => {
@@ -80,7 +80,7 @@ client.deleteTemplate("password_reset").then(result => {
 });
 ```
 
-**Validate template**
+## Validate template
 
 ``` javascript
 client.validateTemplate({

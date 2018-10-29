@@ -19,6 +19,7 @@ accountClient.getDomain(1).then(result => {
 }).catch(error => {
     if (error instanceof postmark.Errors.UnknownError) {
         console.log("Unkown Postmark error");
+        console.error(error)
     };
 
     if (error.name === 'ApiInputError') {

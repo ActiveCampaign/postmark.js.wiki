@@ -10,16 +10,17 @@ const serverToken = "xxxx-xxxxx-xxxx-xxxxx-xxxxxx"
 let client = new postmark.ServerClient(serverToken);
 ```
 
+## Retrieve delivery statistics
+
 ``` javascript
-// retrieve delivery stats
 client.getDeliveryStatistics().then(result => {
     console.log(result.Bounces[0].Name);
 });
 ``` 
-Retrieve all the bounces:
+
+## Retrieve all the bounces:
 
 ``` javascript
-// retrieve a list of bounces
 client.getBounces({count:1, offset:0}).then(result => {
     console.log("Get Bounces");
     console.log(result.Bounces[0].RecordType);
@@ -28,27 +29,40 @@ client.getBounces({count:1, offset:0}).then(result => {
 });
 ```
 
+## Retrieve a single bounce by bounce ID
+
 ``` javascript
-
-
-// retrieve a single bounce by bounce ID
-Bounce bounce = client.getBounce(bounceId);
-System.out.println(bounce.getDescription());
+client.getBounce(134567).then(result => {
+    console.log("Get Bounces by ID");
+    console.log(result.BouncedAt);
+});
 ```
 
-``` java
-// retrieve a single bounce dump
-BounceDump bounceDump = client.getBounceDump(bounceId);
+## Retrieve a single bounce dump
+
+``` javascript
+client.getBounceDump(1234567).then(result => {
+    console.log("Get Bounces Dump");
+    console.log(result.Body);
+});
 ```
 
-``` java
-// activate a single bounce message
-Bounces bounces = client.getBounces(Parameters.init().build("count", 1).build("offset", 0).build("inactive",true));
-client.activateBounce(bounces.getBounces().get(0).getId());
+## Activate a single bounce message
+
+You can activate a bounce some of the bounced messages.
+
+``` javascript
+client.activateBounce(1234567).then(result => {
+    console.log(result.Message);
+    console.log(result.Bounce.ID)
+});
 ```
 
-``` java
-// retrieve a list of all bounce tags
-ArrayList<String> bounceTags = client.getBounceTags();
-System.out.println(bounceTags);
+## retrieve a list of all bounce tags
+
+``` javascript
+client.getBounceTags().then(result => {
+    console.log("Bounce Tags");
+    console.log(result.pop());
+});
 ```

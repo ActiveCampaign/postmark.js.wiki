@@ -16,7 +16,8 @@ accountClient.getSenderSignatures().then(result => {
     console.log(result.TotalCount);
     console.log(result.SenderSignatures);
     console.log(result.SenderSignatures[0].Domain);
-});```
+});
+```
 
 ## Retrieve sender signature details
 

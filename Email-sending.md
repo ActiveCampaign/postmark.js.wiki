@@ -3,7 +3,6 @@ With [Postmark](https://postmarkapp.com) you can send emails easy. Before diving
 To send a simple email, all you need to do is to create Postmark ServerClient and send a message. You can validate the message by validating result.
 
 For these API requests you will need to use a server API token. 
-Once you obtain it, you will need to use server API client.
 
 ``` javascript
 const serverToken = "xxxx-xxxxx-xxxx-xxxxx-xxxxxx"

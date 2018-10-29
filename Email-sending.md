@@ -184,6 +184,10 @@ client.sendEmailBatch(
 });
 ``` 
 
+## Embed images in emails
+
+If you would like to embed images in your emails check out the following [article with example](https://github.com/wildbit/postmark.js/wiki/Embedding-Images-in-Emails).
+
 
 
        

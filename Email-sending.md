@@ -102,9 +102,22 @@ client.sendEmail(
 
 ## Sending a message with attachments
 
+Sending attachments is easy. All you need to do is create an array of attachments you plan to send.
+Keep in mind though that you need to [Base64 encode](https://postmarkapp.com/developer/api/email-api#send-a-single-email) content you plan to send.
 
 ``` javascript
+let message = new postmark.Models.Message("from@example.com", "Test subject", "Html body", "Text body", "to@example.com");
+let attachment = new postmark.Models.Attachment("weeklyReport", "base64encoded content", "text");
+message.Attachments = [attachment]
 
+client.sendEmail(message).then(response => {
+    console.log("Sending message");
+    console.log(response.To);
+    console.log(response.SubmittedAt);
+    console.log(response.Message);
+    console.log(response.MessageID);
+    console.log(response.ErrorCode)
+});
 ```
 
 ## Sending a message with custom headers

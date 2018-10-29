@@ -115,7 +115,17 @@ Postmark library allows you to specify headers by passing an Array of all your h
 Check out the code example.
 
 ``` javascript
+let message = new postmark.Models.Message("from@example.com", "Test subject", "Html body", "Text body", "to@example.com");
+message.Headers = [{Name: "header_name1", Value: "header_value1"}, {Name: "header_name2", Value: "header_value2"}];
 
+client.sendEmail(message).then(response => {
+    console.log("Sending message");
+    console.log(response.To);
+    console.log(response.SubmittedAt);
+    console.log(response.Message);
+    console.log(response.MessageID);
+    console.log(response.ErrorCode)
+});
 ``` 
 
 ## Sending message to multiple recipients

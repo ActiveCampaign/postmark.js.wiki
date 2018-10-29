@@ -12,9 +12,29 @@ To read more about tokens, check out our [developer docs](https://postmarkapp.co
 
 Sending email with [Postmark](https://postmarkapp.com/) is super easy, check out the following code example.
 
+The example shows code in Javascript ES5:
+
 ``` javascript
 var postmark = require("postmark");
 var client = new postmark.ServerClient("<server token>");
+
+client.sendEmail(
+    {
+        From: "igor@wildbit.com",
+        To: "igor@wildbit.com",
+        Subject: "Hello from Postmark!",
+        HtmlBody: "Hello message body."
+    }
+, function(err, data) {
+        console.log(err)
+        console.log(data) });
+```
+
+Same example using Javascript ES6 code:
+
+``` javascript
+let postmark = require("postmark");
+let client = new postmark.ServerClient("<server token>");
 
 client.sendEmail(
     {
@@ -29,5 +49,6 @@ client.sendEmail(
     console.log(response.Message);
 });
 ```
+
 
 Please note that in the code example above you need to change <server token> to a server token from your account, and you need to change <sender signature> to a verified signature (from address), you created in your account.

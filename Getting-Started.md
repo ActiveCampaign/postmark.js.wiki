@@ -52,3 +52,5 @@ client.sendEmail(
 
 
 Please note that in the code example above you need to change <server token> to a server token from your account, and you need to change <sender signature> to a verified signature (from address), you created in your account.
+
+To use the full potential of the library, we recommend using Typescript. Detailed documentation of each library method with additional details about types if using typescript can be found [here](https://wildbit.github.io/postmark.js/). 

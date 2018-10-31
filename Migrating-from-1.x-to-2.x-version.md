@@ -1,7 +1,8 @@
 There has been a lot of improvements in version 2 of the library which we migrated to [Typescript](https://www.typescriptlang.org/).
 However migration to it should be pretty easy.
 
-All you would need to do is migrate clients if you would like, in latest version of library we also provide backward compatibility.
+All you would need to do is migrate clients if you would like to. 
+In latest version of library we also provide backward compatibility.
 
 **Version 1.x clients initialization**
 

@@ -86,7 +86,7 @@ Setting up link tracking is easy. All you need to to is set the message to track
 * HtmlAndText
 * None
 
-This will allow Postmark to track emails in text, html body of your message or both.
+This will allow Postmark to track links in text, html body of your message or both.
 
 ``` javascript
 client.sendEmail(

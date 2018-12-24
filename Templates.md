@@ -128,3 +128,7 @@ client.sendEmailBatchWithTemplates([
     }
 ]);
 ```
+
+## Push templates from one server to another
+
+If you would like to push templates from one server to another one, check out the [following article.](https://github.com/wildbit/postmark.js/wiki/Templates).

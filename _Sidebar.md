@@ -6,6 +6,7 @@
 * [Email sending](https://github.com/wildbit/postmark.js/wiki/Email-sending)
 * [Bounces](https://github.com/wildbit/postmark.js/wiki/Bounces)
 * [Templates](https://github.com/wildbit/postmark.js/wiki/Templates)
+* [Templates Push](https://github.com/wildbit/postmark.js/wiki/Templates-pushes)
 * [Server](https://github.com/wildbit/postmark.js/wiki/Server)
 * [Servers](https://github.com/wildbit/postmark.js/wiki/Servers)
 * [Messages](https://github.com/wildbit/postmark.js/wiki/Messages)

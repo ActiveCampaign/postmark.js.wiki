@@ -10,11 +10,14 @@ let accountClient = new postmark.AccountClient(accountToken);
 ## Push templates
 
 ``` javascript
-client.getTemplates().then(result => {
-    console.log(result);
-    console.log(result.Templates[0].Name);
-    console.log(result.Templates[0].TemplateId);
-    console.log(result.Templates[0].Active);
+accountClient.pushTemplates({SourceServerID:1, DestinationServerID:2, PerformChanges: false}).then((result:TemplatesPush) => {
+   console.log(result.TotalCount);
+   console.log(result.Templates[0].Action);
+   console.log(result.Templates[0].Alias);
+   console.log(result.Templates[0].Name);
+   console.log(result.Templates[0].TemplateId);
+}).catch((error) => {
+   console.error(error);
 });
 ```
 

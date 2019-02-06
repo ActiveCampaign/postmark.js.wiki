@@ -182,8 +182,10 @@ client.sendEmailBatch(
     console.log(response[0].Message);
     console.log(response[1].Message);
 });
-``` 
+```
 
+Please note that the delivering email in batches will return a 200-level HTTP status, even when validation for individual messages may fail. Users of this endpoint should check the response for each message in the response from our API.
+ 
 ## Embed images in emails
 
 If you would like to embed images in your emails check out the following [article with example](https://github.com/wildbit/postmark.js/wiki/Embedding-Images-in-Emails).

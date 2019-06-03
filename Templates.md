@@ -110,6 +110,8 @@ client.sendEmailWithTemplate({
 });
 ```
 
+In case you would like to attach attachments and you are not sure how to do it, feel free to check out email [sending tutorial](https://github.com/wildbit/postmark.js/wiki/Email-sending).
+
 ## Send batch email with templates
 
 ``` javascript

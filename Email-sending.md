@@ -106,9 +106,12 @@ Sending attachments is easy. All you need to do is create an array of attachment
 Keep in mind though that you need to [Base64 encode](https://postmarkapp.com/developer/api/email-api#send-a-single-email) content you plan to send.
 
 ``` javascript
+let fs = require('fs');
+
 let message = new postmark.Models.Message("from@example.com", "Test subject", "Html body", "Text body", "to@example.com");
-let attachment = new postmark.Models.Attachment("weeklyReport", "base64encoded content", "text");
-message.Attachments = [attachment]
+const attachment1 = new postmark.Models.Attachment("report.txt", Buffer.from("test").toString("base64"), "text");
+const attachment2 = new postmark.Models.Attachment("book.pdf", fs.readFileSync('/Folder/book.pdf').toString("base64"), "application/pdf");
+message.Attachments = [attachment1, attachment2]
 
 client.sendEmail(message).then(response => {
     console.log("Sending message");

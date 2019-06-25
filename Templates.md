@@ -126,6 +126,22 @@ client.validateTemplate({
 });
 ```
 
+## Validate template
+
+``` javascript
+client.validateTemplate({
+    TemplateType: "Layout",
+    HtmlBody: "Html body {{#company}}test{{/company}} {{{@content}}}",
+    TextBody: "Text body {{#company}}test{{/company}} {{{@content}}}",
+}).then(result => {
+    console.log(result.AllContentIsValid);
+    console.log(result.HtmlBody.ContentIsValid);
+    console.log(result.TextBody.ContentIsValid);
+}).catch(error => {
+    console.log(error);
+});
+```
+
 ## Send email with template
 
 ``` javascript

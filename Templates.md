@@ -18,6 +18,17 @@ client.getTemplates().then(result => {
 });
 ```
 
+## Get list of available layouts
+
+``` javascript
+client.getTemplates({count:5, offset:0, templateType: 'Layout'}).then( result => {
+    console.log(result);
+    console.log(result.Templates[0].Name);
+    console.log(result.Templates[0].TemplateId);
+    console.log(result.Templates[0].Active);
+});
+```
+
 ## Get template by ID
 
 ``` javascript

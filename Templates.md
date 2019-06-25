@@ -126,7 +126,7 @@ client.validateTemplate({
 });
 ```
 
-## Validate template
+## Validate layout
 
 ``` javascript
 client.validateTemplate({

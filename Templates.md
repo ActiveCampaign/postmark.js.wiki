@@ -67,6 +67,14 @@ client.createTemplate({Name: "welcome email", HtmlBody: "test", Subject: "test"}
 });
 ```
 
+## Create a new layout
+
+``` javascript
+client.createTemplate({Name: "welcome email", HtmlBody: "test {{{@content}}}", TextBody: "test {{{@content}}}", TemplateType: "Layout"}).then(result => {
+    console.log(result.Name);
+});
+```
+
 ## Update template by ID
 
 ``` java

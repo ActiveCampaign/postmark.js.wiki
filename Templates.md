@@ -20,6 +20,14 @@ client.getTemplates().then(result => {
 
 ## Get list of available layouts
 
+There are three options when retrieving templates. You can retrieve layouts, templates or both. You would need to use `templateType` options with one of following values:
+
+* Layout
+* Standard
+* All
+
+Standard would retrieve standard templates for example.
+
 ``` javascript
 client.getTemplates({count:5, offset:0, templateType: 'Layout'}).then( result => {
     console.log(result);

@@ -48,7 +48,7 @@ client.getTemplate(12345).then(result => {
 });
 ``` 
 
-## Get template by Alias
+## Get template or layout by Alias
 
 ``` javascript
 client.getTemplate("password_reset").then(result => {
@@ -75,7 +75,7 @@ client.editTemplate(8773462, {Name: "changeName"}).then(result => {
 });
 ```
 
-## Update template by Alias
+## Update template or layout by Alias
 
 ``` javascript
 client.editTemplate("password_reset", {Name: "changeName"}).then(result => {
@@ -91,7 +91,7 @@ client.deleteTemplate(123456).then(result => {
 });
 ```
 
-## Delete template by Alias
+## Delete template or layout by Alias
 
 ``` java
 client.deleteTemplate("password_reset").then(result => {

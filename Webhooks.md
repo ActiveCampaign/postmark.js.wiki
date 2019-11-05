@@ -68,7 +68,7 @@ client.editWebhook(12345, {
 });
 ```
 
-## Delete template by ID
+## Delete webhook by ID
 
 ``` javascript
 client.deleteWebhook(123456).then(result => {

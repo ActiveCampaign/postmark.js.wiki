@@ -63,7 +63,7 @@ client.editWebhook(12345, {
     Url: 'https://tester.com',
     HttpAuth: { Username: 'test', Password: 'test'},
     Triggers: { Open: { Enabled: true }
-}).then(result => {
+}}).then(result => {
     console.log(result);
 });
 ```

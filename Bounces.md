@@ -57,12 +57,3 @@ client.activateBounce(1234567).then(result => {
     console.log(result.Bounce.ID)
 });
 ```
-
-## Retrieve a list of all bounce tags
-
-``` javascript
-client.getBounceTags().then(result => {
-    console.log("Bounce Tags");
-    console.log(result.pop());
-});
-```

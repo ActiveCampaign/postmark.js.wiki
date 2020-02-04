@@ -15,6 +15,7 @@
 * [Sender Signatures](https://github.com/wildbit/postmark.js/wiki/Sender-signatures)
 * [Stats](https://github.com/wildbit/postmark.js/wiki/Stats)
 * [Trigger Inbound Rules](https://github.com/wildbit/postmark.js/wiki/Trigger-Inbound-Rules)
+* [Suppressions](https://github.com/wildbit/postmark.js/wiki/Suppressions)
 * [Embedding images in emails](https://github.com/wildbit/postmark.js/wiki/Embedding-Images-in-Emails)
 * [Error Handling](https://github.com/wildbit/postmark.js/wiki/Error-Handling)
 * [Troubleshooting](https://github.com/wildbit/postmark.js/wiki/Troubleshooting)

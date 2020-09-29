@@ -9,6 +9,7 @@
 * [Templates Push](https://github.com/wildbit/postmark.js/wiki/Templates-pushes)
 * [Server](https://github.com/wildbit/postmark.js/wiki/Server)
 * [Servers](https://github.com/wildbit/postmark.js/wiki/Servers)
+* [Message Streams](https://github.com/wildbit/postmark.js/wiki/Message-Streams)
 * [Webhooks](https://github.com/wildbit/postmark.js/wiki/Webhooks)
 * [Messages](https://github.com/wildbit/postmark.js/wiki/Messages)
 * [Domains](https://github.com/wildbit/postmark.js/wiki/Domains)

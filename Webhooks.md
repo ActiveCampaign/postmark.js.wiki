@@ -56,7 +56,7 @@ client.createWebhook({
     console.log(result);
 });
 ```
-if `MessageStream` field is provided, webhook will be created on specific stream.
+If `MessageStream` field is provided, webhook will be created on specific stream. By default webhook is created on default Transactioal stream.
 
 ## Update webhook by ID
 

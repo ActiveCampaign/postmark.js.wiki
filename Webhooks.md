@@ -56,6 +56,8 @@ client.createWebhook({
     console.log(result);
 });
 ```
+if `MessageStream` field is provided, webhook will be created on specific stream.
+
 ## Update webhook by ID
 
 ``` java

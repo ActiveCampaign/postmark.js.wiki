@@ -133,7 +133,7 @@ You will use similar process as for regular attachments.
 ``` javascript
 let fs = require('fs');
 
-let message = new postmark.Models.Message("from@example.com", "Test subject", "<!DOCTYPE html><html><body><p>Hello world <img src="cid:image.jpg"/></a></p></body></html>", "Text body", "to@example.com");
+let message = new postmark.Models.Message("from@example.com", "Test subject", "<!DOCTYPE html><html><body><p>Hello world <img src=\"cid:image.jpg\"/></a></p></body></html>", "Text body", "to@example.com");
 
 const image: Attachment = new postmark.Models.Attachment("zoom", fs.readFileSync('/Users/ibalosh/Documents/Temp/zoom.jpg').toString("base64"), "image/jpg");
 message.Attachments = [image]

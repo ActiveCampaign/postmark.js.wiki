@@ -133,9 +133,14 @@ You will use similar process as for regular attachments.
 ``` javascript
 let fs = require('fs');
 
+// create a message that you plan to send
 let message = new postmark.Models.Message("from@example.com", "Test subject", "<!DOCTYPE html><html><body><p>Hello world <img src=\"cid:image.jpg\"/></a></p></body></html>", "Text body", "to@example.com");
 
-const image: Attachment = new postmark.Models.Attachment("zoom", fs.readFileSync('/Users/path/image').toString("base64"), "image/jpg", "cid:image.jpg");message.Attachments = [image]
+// load an attachment with provided name, base64 encoded string that represents it's content, type and content id 
+const image: Attachment = new postmark.Models.Attachment("Picture", fs.readFileSync('/Users/path/image').toString("base64"), "image/jpg", "cid:image.jpg");
+
+// attach inline image to message planned to be sent
+message.Attachments = [image]
 
 client.sendEmail(message).then(response => {
     console.log(response.To);

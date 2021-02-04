@@ -135,8 +135,7 @@ let fs = require('fs');
 
 let message = new postmark.Models.Message("from@example.com", "Test subject", "<!DOCTYPE html><html><body><p>Hello world <img src=\"cid:image.jpg\"/></a></p></body></html>", "Text body", "to@example.com");
 
-const image: Attachment = new postmark.Models.Attachment("zoom", fs.readFileSync('/Users/ibalosh/Documents/Temp/zoom.jpg').toString("base64"), "image/jpg");
-message.Attachments = [image]
+const image: Attachment = new postmark.Models.Attachment("zoom", fs.readFileSync('/Users/path/image').toString("base64"), "image/jpg", "cid:image.jpg");message.Attachments = [image]
 
 client.sendEmail(message).then(response => {
     console.log(response.To);

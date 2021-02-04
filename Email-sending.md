@@ -123,6 +123,28 @@ client.sendEmail(message).then(response => {
 });
 ```
 
+## Sending a message with inline attachments
+
+In order to send email with inline images, you will need to add images as attachments with ContentId.
+In your html email body you need to reference this ContentId.
+ 
+You will use similar process as for regular attachments.
+
+``` javascript
+let fs = require('fs');
+
+let message = new postmark.Models.Message("from@example.com", "Test subject", "<!DOCTYPE html><html><body><p>Hello world <img src="cid:image.jpg"/></a></p></body></html>", "Text body", "to@example.com");
+
+const image: Attachment = new postmark.Models.Attachment("zoom", fs.readFileSync('/Users/ibalosh/Documents/Temp/zoom.jpg').toString("base64"), "image/jpg");
+message.Attachments = [image]
+
+client.sendEmail(message).then(response => {
+    console.log(response.To);
+    console.log(response.SubmittedAt);
+    console.log(response.Message);
+});
+```
+
 ## Sending a message with custom headers
 
 Library allows you to simply specify custom headers which you would like to be sent in your email message.

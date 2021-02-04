@@ -125,10 +125,10 @@ client.sendEmail(message).then(response => {
 
 ## Sending a message with inline attachments
 
-In order to send email with inline images, you will need to add images as attachments with ContentId.
-In your html email body you need to reference this ContentId.
+In order to send email with inline images, you will need to add images as attachments. These special attachments have to have ContentId.
+In your email message, in html body you can reference by ContentId to a specific image attachment to use it inline.
  
-You will use similar process as for regular attachments.
+In order to do that, you will use similar process as for regular attachments.
 
 ``` javascript
 let fs = require('fs');

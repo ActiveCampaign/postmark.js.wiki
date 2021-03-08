@@ -42,7 +42,10 @@ client.editMessageStream('outbound',
 ## Create message stream
 
 ``` javascript
-client.createMessageStream({Name: 'Test', ID: 'teststream', MessageStreamType: 'Transactional'}).then( result => {
+client.createMessageStream({
+  Name: 'Test', ID: 'teststream', MessageStreamType: 'Transactional',
+  SubscriptionManagementConfiguration: {UnsubscribeHandlingType: UnsubscribeHandlingTypes.None},
+}).then( result => {
   console.log(result);
 }).catch( error => {
   console.log(error);

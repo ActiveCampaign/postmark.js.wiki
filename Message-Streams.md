@@ -32,7 +32,7 @@ client.getMessageStream('outbound').then(result => {
 ``` javascript
 client.editMessageStream('outbound', 
 { Name: 'Default Outbound Stream', 
-  Description: 'Description'
+  Description: 'Description',
   SubscriptionManagementConfiguration: { UnsubscribeHandlingType: UnsubscribeHandlingTypes.Postmark}
 }).then(result => {
   console.log(result)

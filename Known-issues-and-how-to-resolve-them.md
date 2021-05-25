@@ -14,3 +14,9 @@ check out:
 * [read article](https://github.com/anodynos/upath/issues/20)
 
 Removing lock files [might solve](https://github.com/wildbit/postmark.js/issues/33) the problem above. 
+
+## PostmarkError: The string did not match the expected pattern
+
+Can happen when running tests with jest and using postmark client 2.7.4. Jest runs by default in jsdom mode so it has a window. When changed jest to run in node, this error went away. Apparently, Axios is doing something funny in a browser context.
+
+Axios [details](https://github.com/facebook/jest/issues/5737). More details about this can be found [here](https://github.com/wildbit/postmark.js/issues/61).

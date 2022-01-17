@@ -1,5 +1,5 @@
 We added a custom error handler to the library, so that you can handle errors easier.
-You can handler errors two ways, through callbacks and through promises.
+You can handle errors two ways, through callbacks and through promises.
 
 Let's check out both.
 

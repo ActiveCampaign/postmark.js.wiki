@@ -1,7 +1,7 @@
 ## General information
 
 * [Overview](https://github.com/wildbit/postmark.js/wiki)
-* [Migration from version 1x](https://github.com/wildbit/postmark.js/wiki/Migrating-from-1.x-to-2.x-version)
+* [Migration from older version](https://github.com/wildbit/postmark.js/wiki/Migrating-from-older-version)
 * [Getting started](https://github.com/wildbit/postmark.js/wiki/Getting-Started)
 * [Email sending](https://github.com/wildbit/postmark.js/wiki/Email-sending)
 * [Bounces](https://github.com/wildbit/postmark.js/wiki/Bounces)

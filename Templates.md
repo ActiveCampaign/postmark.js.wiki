@@ -149,11 +149,11 @@ client.sendEmailWithTemplate({
     TemplateId:1234567,
     From: "from@example.com",
     To: "to@example.com",
-    TemplateModel: {company: "wildbit"}
+    TemplateModel: {company: "ActiveCampaign"}
 });
 ```
 
-In case you would like to attach attachments and you are not sure how to do it, feel free to check out email [sending tutorial](https://github.com/wildbit/postmark.js/wiki/Email-sending).
+In case you would like to attach attachments and you are not sure how to do it, feel free to check out email [sending tutorial](https://github.com/ActiveCampaign/postmark.js/wiki/Email-sending).
 
 ## Send batch email with templates
 
@@ -163,17 +163,17 @@ client.sendEmailBatchWithTemplates([
         TemplateId:1234567,
         From: "from@example.com",
         To: "to@example.com",
-        TemplateModel: {company: "wildbit"}
+        TemplateModel: {company: "ActiveCampaign"}
     },
     {
         TemplateId:1234567,
         From: "from@example.com",
         To: "to@example.com",
-        TemplateModel: {company: "wildbit"}
+        TemplateModel: {company: "ActiveCampaign"}
     }
 ]);
 ```
 
 ## Push templates from one server to another
 
-If you would like to push templates from one server to another one, check out the [following article.](https://github.com/wildbit/postmark.js/wiki/Templates-pushes).
+If you would like to push templates from one server to another one, check out the [following article.](https://github.com/ActiveCampaign/postmark.js/wiki/Templates-pushes).

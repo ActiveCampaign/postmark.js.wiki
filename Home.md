@@ -4,4 +4,4 @@
 
 ### Getting Started
 
-If you are new to [Postmark](https://postmarkapp.com/), welcome! You can get started with the latest version of the client on our [Getting Started](https://github.com/wildbit/postmark-js/wiki/Getting-Started) wiki page and checkout code examples there.
+If you are new to [Postmark](https://postmarkapp.com/), welcome! You can get started with the latest version of the client on our [Getting Started](https://github.com/ActiveCampaign/postmark-js/wiki/Getting-Started) wiki page and checkout code examples there.

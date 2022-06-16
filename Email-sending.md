@@ -1,4 +1,4 @@
-With [Postmark](https://postmarkapp.com) you can send emails easy. Before diving into this chapter, make sure you have checked out our [getting started page](https://github.com/wildbit/postmark.js/wiki/Getting-Started).
+With [Postmark](https://postmarkapp.com) you can send emails easy. Before diving into this chapter, make sure you have checked out our [getting started page](https://github.com/ActiveCampaign/postmark.js/wiki/Getting-Started).
 
 To send a simple email, all you need to do is to create Postmark ServerClient and send a message. You can validate the message by validating result.
 
@@ -217,7 +217,7 @@ client.sendEmailBatch(
  
 ## Embed images in emails
 
-If you would like to embed images in your emails check out the following [article with example](https://github.com/wildbit/postmark.js/wiki/Embedding-Images-in-Emails).
+If you would like to embed images in your emails check out the following [article with example](https://github.com/ActiveCampaign/postmark.js/wiki/Embedding-Images-in-Emails).
 
 
 

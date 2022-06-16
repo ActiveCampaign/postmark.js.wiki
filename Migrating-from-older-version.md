@@ -28,7 +28,7 @@ let client = new postmark.ServerClient(serverToken);
 let accountClient = new postmark.AccountClient(accountToken);
 ```
 
-From then on, you should be good to go. Most of the things will work pretty much the same. For additional details about each method, you can check out [code examples at wiki](https://github.com/wildbit/postmark.js/wiki) and the detailed [typescript documentation](https://wildbit.github.io/postmark.js/) which will guide you even further.
+From then on, you should be good to go. Most of the things will work pretty much the same. For additional details about each method, you can check out [code examples at wiki](https://github.com/ActiveCampaign/postmark.js/wiki) and the detailed [typescript documentation](https://ActiveCampaign.github.io/postmark.js/) which will guide you even further.
 
 **Version 3 upgrade**
 

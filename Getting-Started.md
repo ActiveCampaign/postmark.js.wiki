@@ -21,8 +21,8 @@ var client = new postmark.ServerClient(serverToken);
 
 client.sendEmail(
     {
-        From: "igor@wildbit.com",
-        To: "igor@wildbit.com",
+        From: "igor@activecampaign.com",
+        To: "igor@activecampaign.com",
         Subject: "Hello from Postmark!",
         HtmlBody: "Hello message body."
     }
@@ -55,6 +55,6 @@ client.sendEmail(
 
 Please note that in the code example above you need to change <server token> to a server token from your account, and you need to change <sender signature> to a verified signature (from address), you created in your account.
 
-To use the full potential of the library, we recommend using Typescript. Detailed documentation of each library method with additional details about types when using typescript can be found [here](https://wildbit.github.io/postmark.js/). 
+To use the full potential of the library, we recommend using Typescript. Detailed documentation of each library method with additional details about types when using typescript can be found [here](https://ActiveCampaign.github.io/postmark.js/). 
 
-To check out more examples about sending with library, check out [email sending](https://github.com/wildbit/postmark.js/wiki/Email-sending) section. It should help you going quickly with library usage.
+To check out more examples about sending with library, check out [email sending](https://github.com/ActiveCampaign/postmark.js/wiki/Email-sending) section. It should help you going quickly with library usage.

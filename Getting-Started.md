@@ -34,7 +34,7 @@ client.sendEmail(
 Same example using Javascript ES6 code:
 
 ``` javascript
-let postmark = require("postmark");
+import * as postmark from "postmark";
 const serverToken = "xxxx-xxxxx-xxxx-xxxxx-xxxxxx";
 let client = new postmark.ServerClient(serverToken);
 

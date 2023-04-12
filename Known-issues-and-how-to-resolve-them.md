@@ -20,3 +20,7 @@ Removing lock files [might solve](https://github.com/ActiveCampaign/postmark.js/
 Can happen when running tests with jest and using postmark client. Jest runs by default in jsdom mode so it has a window. When changed jest to run in node, this error went away. Apparently, Axios is doing something funny in a browser context.
 
 Axios [details](https://github.com/facebook/jest/issues/5737). More details about this can be found [here](https://github.com/ActiveCampaign/postmark.js/issues/61).
+
+## Library not working on Cloudfare
+
+Postmark.js library is a library running on Node.JS. Cloudfare is running V8 at the moment, [and doesn't support NodeJS runtime](https://github.com/ActiveCampaign/postmark.js/issues/123), therefore the library will not work with it.

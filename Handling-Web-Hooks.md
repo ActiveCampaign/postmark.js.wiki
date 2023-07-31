@@ -38,4 +38,4 @@ httpClient.get("https://www.example.com/bounce-hook").then((response:any) => {
 });
 ```
 
-Webhooks are available in Postmark NodeJS model, since version 3.0.19.
+Webhook types are available in Postmark library since version 3.0.19.

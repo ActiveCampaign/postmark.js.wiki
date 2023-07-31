@@ -7,7 +7,7 @@ You can find an example below how to do that, in case you are using [axion](http
 ``` javascript
 const httpClient = require('axios');
 
-# response from example.com/test is a JSON array
+// response from example.com/test is a JSON array
 httpClient.get("https://www.example.com/test").then((response:any) => {
   let subscriptionChangeWebhook:postmark.Models.SubscriptionChangeWebhook = response.data[0];
   console.log(subscriptionChangeWebhook.ChangedAt)

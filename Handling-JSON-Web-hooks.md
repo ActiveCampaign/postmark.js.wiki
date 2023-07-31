@@ -1,8 +1,8 @@
 ## Handling JSON web hooks with supported types
 
-If you have setup [one or more web hook URLs](https://postmarkapp.com/developer/api/webhooks-api#create-a-webhook) you can retrieve the web hooks with http client of your preference. You can use Typescript types from Postmark NodeJS library for managing JSON web hooks you retrieve.
+If you have setup [one or more web hook URLs](https://postmarkapp.com/developer/api/webhooks-api#create-a-webhook) you will probably retrieve the web hooks with http client of your preference. You can use Typescript types from Postmark NodeJS library on JSON web hooks you retrieve.
 
-Here is an example how to do that in case you are using [axion](https://github.com/axios/axios) http client.
+You can find an example below how to do that, in case you are using [axion](https://github.com/axios/axios) http client.
 
 ``` javascript
 const httpClient = require('axios');

@@ -7,15 +7,30 @@ You can find an example below how to do that, in case you are using [axion](http
 ``` javascript
 const httpClient = require('axios');
 
-// response from example.com/test is a JSON array
 httpClient.get("https://www.example.com/test").then((response:any) => {
-  let inboundWebhook:postmark.Models.InboundWebhook = response.data[0];
+  let inboundWebhook:postmark.Models.InboundWebhook = response.data;
   console.log(inboundWebhook.From)
+}).catch((error:Error) => {
+  console.log("Error: ", error.message);
+});
+```
 
-  let deliveryWebhook:postmark.Models.DeliveryWebhook = response.data[1];
+``` javascript
+const httpClient = require('axios');
+
+httpClient.get("https://www.example.com/test").then((response:any) => {
+  let deliveryWebhook:postmark.Models.DeliveryWebhook = response.data;
   console.log(deliveryWebhook.MessageId);
+}).catch((error:Error) => {
+  console.log("Error: ", error.message);
+});
+```
 
-  let bounceWebhook:postmark.Models.BounceWebhook = response.data[2];
+``` javascript
+const httpClient = require('axios');
+
+httpClient.get("https://www.example.com/test").then((response:any) => {
+  let bounceWebhook:postmark.Models.BounceWebhook = response.data;
   console.log(bounceWebhook.MessageID)
   console.log(bounceWebhook.ServerID)
 }).catch((error:Error) => {

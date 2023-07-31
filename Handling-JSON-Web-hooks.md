@@ -6,30 +6,31 @@ You can find an example below how to do that, in case you are using [axion](http
 
 ``` javascript
 const httpClient = require('axios');
-httpClient.get("https://www.example.com/test").then((res:any) => {
- let subscriptionChangeWebhook:postmark.Models.SubscriptionChangeWebhook = res.data[5];
- console.log(subscriptionChangeWebhook.ChangedAt)
 
- let inboundWebhook:postmark.Models.InboundWebhook = res.data[0];
- console.log(inboundWebhook.From)
+httpClient.get("https://www.example.com/test").then((response:any) => {
+  let subscriptionChangeWebhook:postmark.Models.SubscriptionChangeWebhook = response.data[1];
+  console.log(subscriptionChangeWebhook.ChangedAt)
 
- let deliveryWebhook:postmark.Models.DeliveryWebhook = res.data[0];
- console.log(deliveryWebhook.MessageId);
+  let inboundWebhook:postmark.Models.InboundWebhook = response.data[0];
+  console.log(inboundWebhook.From)
 
- let spamWebhook:postmark.Models.BounceWebhook = res.data[1];
- console.log(spamWebhook.MessageID);
+  let deliveryWebhook:postmark.Models.DeliveryWebhook = response.data[0];
+  console.log(deliveryWebhook.MessageId);
 
- let bounceWebhook:postmark.Models.BounceWebhook = res.data[2];
- console.log(bounceWebhook.MessageID)
- console.log(bounceWebhook.ServerID)
+  let spamWebhook:postmark.Models.BounceWebhook = response.data[1];
+  console.log(spamWebhook.MessageID);
 
- let clickWebhook:postmark.Models.ClickWebhook = res.data[0];
- console.log(clickWebhook.MessageID)
+  let bounceWebhook:postmark.Models.BounceWebhook = response.data[2];
+  console.log(bounceWebhook.MessageID)
+  console.log(bounceWebhook.ServerID)
 
- let openWebhook:postmark.Models.OpenWebhook = res.data[1];
- console.log(openWebhook.MessageID)
+  let clickWebhook:postmark.Models.ClickWebhook = response.data[0];
+  console.log(clickWebhook.MessageID)
 
-}).catch((err:any) => {
- console.log("Error: ", err.message);
+  let openWebhook:postmark.Models.OpenWebhook = response.data[1];
+  console.log(openWebhook.MessageID)
+
+}).catch((error:Error) => {
+  console.log("Error: ", error.message);
 });
 ```

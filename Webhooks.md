@@ -58,6 +58,8 @@ client.createWebhook({
 ```
 If `MessageStream` field is provided, webhook will be created on specific stream. By default webhook is created on default Transactioal stream.
 
+When retrieving webhooks, in case you want to use types, check out the [following article](https://github.com/ActiveCampaign/postmark.js/wiki/Handling-Web-hooks).
+
 ## Update webhook by ID
 
 ``` java

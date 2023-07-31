@@ -6,7 +6,7 @@ You can find an example below how to do that, in case you are using [axion](http
 
 ``` javascript
 const httpClient = require('axios');
-httpClient.get("https://activeqa:testac2withhooks1@hooks.pm.qashinobi.com/hook/testingjs").then((res:any) => {
+httpClient.get("https://www.example.com/test").then((res:any) => {
  let subscriptionChangeWebhook:postmark.Models.SubscriptionChangeWebhook = res.data[5];
  console.log(subscriptionChangeWebhook.ChangedAt)
 

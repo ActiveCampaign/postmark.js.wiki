@@ -7,7 +7,7 @@ You can find examples below how to do that, in case you are using [axion](https:
 ``` javascript
 const httpClient = require('axios');
 
-httpClient.get("https://www.example.com/test").then((response:any) => {
+httpClient.get("https://www.example.com/inbound-hook").then((response:any) => {
   let inboundWebhook:postmark.Models.InboundWebhook = response.data;
   console.log(inboundWebhook.From)
 }).catch((error:Error) => {
@@ -18,7 +18,7 @@ httpClient.get("https://www.example.com/test").then((response:any) => {
 ``` javascript
 const httpClient = require('axios');
 
-httpClient.get("https://www.example.com/test").then((response:any) => {
+httpClient.get("https://www.example.com/delivery-hook").then((response:any) => {
   let deliveryWebhook:postmark.Models.DeliveryWebhook = response.data;
   console.log(deliveryWebhook.MessageId);
 }).catch((error:Error) => {
@@ -29,7 +29,7 @@ httpClient.get("https://www.example.com/test").then((response:any) => {
 ``` javascript
 const httpClient = require('axios');
 
-httpClient.get("https://www.example.com/test").then((response:any) => {
+httpClient.get("https://www.example.com/bounce-hook").then((response:any) => {
   let bounceWebhook:postmark.Models.BounceWebhook = response.data;
   console.log(bounceWebhook.MessageID)
   console.log(bounceWebhook.ServerID)

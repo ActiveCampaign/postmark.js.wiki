@@ -1,4 +1,4 @@
-## Handling JSON web hooks with by using types
+## Using type on JSON web hooks
 
 If you have setup [one or more web hook URLs](https://postmarkapp.com/developer/api/webhooks-api#create-a-webhook) you will probably retrieve the web hooks with http client of your preference. If you use Typescript, you can use types from Postmark NodeJS library on web hooks you retrieve to manage JSON web hooks easier.
 

@@ -10,15 +10,21 @@ let client = new postmark.AccountClient(accountToken);
 ## Request data removal
 
 ``` javascript
-client.getServer().then(result => {
-    console.log(result.ApiTokens);
+client.createDataRemoval({
+ RequestedFor: "john@example.com",
+ RequestedBy: "michael@example.com",
+ NotifyWhenCompleted: true}).then( result => {
+  console.log(result.ID);
+  console.log(result.Status);
 });
+
 ``` 
 
 ## Retrieve data removal details
 
 ``` javascript
-client.editServer({Color:"blues"}).then(result => {
-    console.log(result.Color);
+client.getDataRemoval(1).then(result => {
+ console.log(result.ID);
+ console.log(result.Status);
 });
 ``` 

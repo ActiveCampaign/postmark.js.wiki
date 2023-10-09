@@ -17,6 +17,7 @@
 * [Stats](https://github.com/ActiveCampaign/postmark.js/wiki/Stats)
 * [Trigger Inbound Rules](https://github.com/ActiveCampaign/postmark.js/wiki/Trigger-Inbound-Rules)
 * [Suppressions](https://github.com/ActiveCampaign/postmark.js/wiki/Suppressions)
+* [Data Removal](https://github.com/ActiveCampaign/postmark.js/wiki/Data-Removal)
 * [Embedding images in emails](https://github.com/ActiveCampaign/postmark.js/wiki/Embedding-Images-in-Emails)
 * [Error Handling](https://github.com/ActiveCampaign/postmark.js/wiki/Error-Handling)
 * [Handling Web Hooks](https://github.com/ActiveCampaign/postmark.js/wiki/Handling-Web-hooks)

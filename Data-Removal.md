@@ -10,7 +10,7 @@ let client = new postmark.AccountClient(accountToken);
 ## Request data removal
 
 ``` javascript
-client.createDataRemoval({
+client.requestDataRemoval({
  RequestedFor: "john@example.com",
  RequestedBy: "michael@example.com",
  NotifyWhenCompleted: true}).then( result => {
@@ -23,7 +23,7 @@ client.createDataRemoval({
 ## Retrieve data removal details
 
 ``` javascript
-client.getDataRemoval(1).then(result => {
+client.getDataRemovalStatus(1).then(result => {
  console.log(result.ID);
  console.log(result.Status);
 });

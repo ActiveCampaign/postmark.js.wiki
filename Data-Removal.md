@@ -1,13 +1,13 @@
-For these API requests you will need to use a server API token. 
-Once you obtain it, you will need to use server API client.
+For these API requests you will need to use a account API token. 
+Once you obtain it, you will need to use account API client.
 
 ``` javascript
 let postmark = require("postmark")
-const serverToken = "xxxx-xxxxx-xxxx-xxxxx-xxxxxx"
-let client = new postmark.ServerClient(serverToken);
+const accountToken = "xxxx-xxxxx-xxxx-xxxxx-xxxxxx"
+let client = new postmark.AccountClient(accountToken);
 ```
 
-## Retrieve server
+## Request data removal
 
 ``` javascript
 client.getServer().then(result => {
@@ -15,7 +15,7 @@ client.getServer().then(result => {
 });
 ``` 
 
-## Update server details
+## Retrieve data removal details
 
 ``` javascript
 client.editServer({Color:"blues"}).then(result => {

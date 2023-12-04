@@ -21,6 +21,10 @@ Can happen when running tests with jest and using postmark client. Jest runs by 
 
 Axios [details](https://github.com/facebook/jest/issues/5737). More details about this can be found [here](https://github.com/ActiveCampaign/postmark.js/issues/61).
 
+## SyntaxError: Unexpected token import - import axios from './lib/axios.js';
+
+You are probably using older version of NodeJS that we don't support.
+
 ## Library not working with Cloudfare workers
 
 Postmark.js library is a library running on Node.JS. Cloudfare is running V8 at the moment, [and doesn't support NodeJS runtime](https://github.com/ActiveCampaign/postmark.js/issues/123), therefore the library will not work with it.

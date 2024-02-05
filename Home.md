@@ -1,6 +1,6 @@
 ## About Postmark Javascript Library
 
-**Postmark Javascript Library** provides an easy to use library that will allow you to leverage the full power of the [Postmark API](https://postmarkapp.com/developer). We recommend visiting first [postmark developer documentation](https://postmarkapp.com/developer) to get to know the Postmark API better.
+**Postmark Javascript Library** provides an easy to use library that will allow you to leverage the full power of the [Postmark API](https://postmarkapp.com/developer) on which the library is based on. We recommend visiting first [postmark developer documentation](https://postmarkapp.com/developer) to get to know the Postmark API better.
 
 ### Getting Started
 

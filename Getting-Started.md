@@ -13,7 +13,7 @@ To read more about tokens, check out our [developer docs](https://postmarkapp.co
 In order to get to know the library and Postmark, we recommend checking:
 
 * [Postmark API reference](https://postmarkapp.com/developer/api/overview) - to get to know Postmark API better
-* [Postmark JS library documentation](https://github.com/ActiveCampaign/postmark.js/wiki) - to get to know this client library which is built upon Postmark API
+* [Postmark JS library documentation (this wiki)](https://github.com/ActiveCampaign/postmark.js/wiki) - to get to know this client library which is built upon Postmark API
 * [Postmark JS library codebase documentation](https://activecampaign.github.io/postmark.js/) - to get to know codebase better
 
 

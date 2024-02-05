@@ -8,6 +8,15 @@ Getting started with [Postmark](https://postmarkapp.com/) is very easy. In order
 Account API token is needed only for admins, for managing account details like domains, signatures, etc.
 To read more about tokens, check out our [developer docs](https://postmarkapp.com/developer/api/overview#authentication).
 
+### Documentation
+
+In order to get to know the library and Postmark, we recommend checking:
+
+* [Postmark API reference](https://postmarkapp.com/developer/api/overview) - to get to know Postmark API better
+* [Postmark JS library documentation](https://github.com/ActiveCampaign/postmark.js/wiki) - to get to know this client library which is built upon Postmark API
+
+
+
 ### Sending your first email
 
 Sending email with [Postmark](https://postmarkapp.com/) is super easy, check out the following code example.

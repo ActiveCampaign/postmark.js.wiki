@@ -1,4 +1,6 @@
-Getting started with [Postmark](https://postmarkapp.com/) is very easy. In order to start using full potential of this library and [Postmark API](https://postmarkapp.com/developer/api/overview#authentication) which library is using, you will need to:
+Getting started with [Postmark](https://postmarkapp.com/) is very easy. 
+
+In order to start using full potential of this library and [Postmark API](https://postmarkapp.com/developer/api/overview#authentication) which library is using, you will need to:
 
 * [Signup for a new account](https://account.postmarkapp.com/sign_up)
 * Retrieve a **Server API token**, from one of the servers you created in your account

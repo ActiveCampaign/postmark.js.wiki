@@ -8,6 +8,7 @@ In order to start using full potential of this library and [Postmark API](https:
 * Create a [sender signature](https://account.postmarkapp.com/signatures/new)
 
 Account API token is needed only for admins, for managing account details like domains, signatures, etc.
+
 To read more about tokens, check out our [developer docs](https://postmarkapp.com/developer/api/overview#authentication).
 
 ### Documentation

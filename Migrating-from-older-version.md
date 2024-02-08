@@ -33,3 +33,8 @@ From then on, you should be good to go. Most of the things will work pretty much
 **Version 3 upgrade**
 
 There are significant core library changes in version 3 but no breaking changes compared to version 2.
+
+**Version 4 upgrade**
+
+There are no breaking code changes here, but we dropped support for [old Node versions](https://github.com/ActiveCampaign/postmark.js/releases/tag/4.0.0).
+

@@ -57,7 +57,7 @@ client.sendEmail(
         Subject: "test email",
         HtmlBody: "test",
         TextBody: "test",
-        MessageStream: “outbound”
+        MessageStream: "outbound"
     }
 ).then(response => {
     console.log(response.Message);

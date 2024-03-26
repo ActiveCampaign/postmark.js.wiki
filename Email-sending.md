@@ -47,6 +47,23 @@ client.sendEmail(
 });
 ```
 
+## Sending a message with custom message stream
+
+``` javascript
+client.sendEmail(
+    {
+        From: "from@example.com",
+        To: "to@example.com",
+        Subject: "test email",
+        HtmlBody: "test",
+        TextBody: "test",
+        MessageStream: “outbound”
+    }
+).then(response => {
+    console.log(response.Message);
+});
+```
+
 ## Sending a message with metadata
 
 ``` javascript
